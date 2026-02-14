@@ -1,0 +1,29 @@
+# Ignore les fichiers de configuration
+#venv/
+#__pycache__/
+#*.pyc
+#db.sqlite3
+#.env
+
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+
+# Virtual environment
+venv/
+.env
+
+# VSCode / Windsurf
+.vscode/
+.idea/
+
+# Migrations cache
+*.log
